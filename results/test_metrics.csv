@@ -1,0 +1,10 @@
+segment,method,eligible_hours,mae
+overall,weekly,2089,69.67209191000478
+overall,ridge,2089,35.64614001606616
+overall,boosted_trees,2089,28.240872341253446
+rush,weekly,348,120.00287356321839
+rush,ridge,348,80.49168909241106
+rush,boosted_trees,348,53.470957959463696
+off_peak,weekly,1741,59.61171740379093
+off_peak,ridge,1741,26.682181900863384
+off_peak,boosted_trees,1741,23.197753561737557

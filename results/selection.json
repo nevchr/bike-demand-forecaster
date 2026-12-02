@@ -1,0 +1,24 @@
+{
+  "source_zip_sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+  "data": {
+    "source_rows": 17379,
+    "unresolvable_local_rows": 2,
+    "elapsed_hours": 17544,
+    "observed_hours": 17377,
+    "unknown_hours": 167
+  },
+  "pooled_validation_mae": {
+    "boosted_trees(max_leaf_nodes=15)": 34.350676283565946,
+    "boosted_trees(max_leaf_nodes=31)": 34.10499019010755,
+    "ridge(alpha=1)": 35.76058226351071,
+    "ridge(alpha=100)": 39.34529603590014,
+    "weekly": 57.567161893092354
+  },
+  "selected_by_family": {
+    "weekly": "weekly",
+    "ridge": "ridge(alpha=1)",
+    "boosted_trees": "boosted_trees(max_leaf_nodes=31)"
+  },
+  "validation_winner": "boosted_trees(max_leaf_nodes=31)",
+  "final_training_hours": 14742
+}
